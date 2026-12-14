@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Dependencies
+
+- `env_logger`: 0.11.12 → 0.11.13 ([#143](https://github.com/CramBL/dependabot-changelog-writer/pull/143))
+- `serde_json`: 1.0.154 → 1.0.157 ([#143](https://github.com/CramBL/dependabot-changelog-writer/pull/143))
+
 ## [1.4.0]
 
 ### Added
